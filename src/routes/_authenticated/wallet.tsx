@@ -10,9 +10,9 @@ import { Panel, Stat, usd } from "@/components/kit";
 export const Route = createFileRoute("/_authenticated/wallet")({
   head: () => ({
     meta: [
-      { title: "My Wallet — Quantflow" },
+      { title: "My Wallet — TRadeEAsy" },
       { name: "description", content: "Your wallet balance, stock holdings, orders and profit & loss." },
-      { property: "og:title", content: "My Wallet — Quantflow" },
+      { property: "og:title", content: "My Wallet — TRadeEAsy" },
       { property: "og:description", content: "Wallet, holdings and P&L." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

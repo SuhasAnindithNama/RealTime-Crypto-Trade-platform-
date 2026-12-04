@@ -9,9 +9,9 @@ export const Route = createFileRoute("/_authenticated/research")({
   validateSearch: (s) => z.object({ symbol: z.string().optional() }).parse(s),
   head: () => ({
     meta: [
-      { title: "AI Stock Research — Quantflow" },
+      { title: "AI Stock Research — TRadeEAsy" },
       { name: "description", content: "Ask AI about any NYSE stock's price history and company data." },
-      { property: "og:title", content: "AI Stock Research — Quantflow" },
+      { property: "og:title", content: "AI Stock Research — TRadeEAsy" },
       { property: "og:description", content: "AI-powered explanations of stock price history and fundamentals." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

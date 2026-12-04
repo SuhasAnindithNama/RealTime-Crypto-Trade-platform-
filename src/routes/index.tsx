@@ -6,9 +6,9 @@ import { Spark, Panel, Stat, usd } from "@/components/kit";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Quantflow — Real-time Crypto Trading Engine" },
+      { title: "TRadeEAsy — Real-time Crypto Trading Engine" },
       { name: "description", content: "Live multi-exchange crypto market data, automated strategies, risk controls and system health." },
-      { property: "og:title", content: "Quantflow — Real-time Crypto Trading Engine" },
+      { property: "og:title", content: "TRadeEAsy — Real-time Crypto Trading Engine" },
       { property: "og:description", content: "Live multi-exchange crypto data with automated trading and risk management." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

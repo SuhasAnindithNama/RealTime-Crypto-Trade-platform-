@@ -10,9 +10,9 @@ import { Panel, usd } from "@/components/kit";
 export const Route = createFileRoute("/_authenticated/watchlist")({
   head: () => ({
     meta: [
-      { title: "Watchlist & Alerts — Quantflow" },
+      { title: "Watchlist & Alerts — TRadeEAsy" },
       { name: "description", content: "Your saved NYSE stocks with live prices, daily changes and price alerts." },
-      { property: "og:title", content: "Watchlist & Alerts — Quantflow" },
+      { property: "og:title", content: "Watchlist & Alerts — TRadeEAsy" },
       { property: "og:description", content: "Track saved stocks and get notified at your target price." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

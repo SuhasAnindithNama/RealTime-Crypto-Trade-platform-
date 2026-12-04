@@ -9,10 +9,10 @@ export const Route = createFileRoute("/auth")({
   validateSearch: (s) => z.object({ redirect: z.string().optional() }).parse(s),
   head: () => ({
     meta: [
-      { title: "Sign in — Quantflow" },
-      { name: "description", content: "Sign in or create your Quantflow account to trade NYSE stocks with a virtual wallet." },
-      { property: "og:title", content: "Sign in — Quantflow" },
-      { property: "og:description", content: "Create your Quantflow trading account." },
+      { title: "Sign in — TRadeEAsy" },
+      { name: "description", content: "Sign in or create your TRadeEAsy account to trade NYSE stocks with a virtual wallet." },
+      { property: "og:title", content: "Sign in — TRadeEAsy" },
+      { property: "og:description", content: "Create your TRadeEAsy trading account." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

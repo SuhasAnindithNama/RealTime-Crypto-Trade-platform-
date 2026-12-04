@@ -7,9 +7,9 @@ import { Panel, Stat, Spark, usd } from "@/components/kit";
 export const Route = createFileRoute("/backtest")({
   head: () => ({
     meta: [
-      { title: "Backtest — Quantflow" },
+      { title: "Backtest — TRadeEAsy" },
       { name: "description", content: "Test a trading strategy and risk limits on historical crypto prices before going live." },
-      { property: "og:title", content: "Backtest — Quantflow" },
+      { property: "og:title", content: "Backtest — TRadeEAsy" },
       { property: "og:description", content: "Simulate strategies on historical crypto data." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

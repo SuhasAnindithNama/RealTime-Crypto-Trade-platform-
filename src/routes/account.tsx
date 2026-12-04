@@ -7,9 +7,9 @@ import { useSession } from "@/hooks/use-session";
 export const Route = createFileRoute("/account")({
   head: () => ({
     meta: [
-      { title: "Demo Account — Quantflow" },
+      { title: "Demo Account — TRadeEAsy" },
       { name: "description", content: "Your demo trading account: funds, holdings, P&L and order ticket." },
-      { property: "og:title", content: "Demo Account — Quantflow" },
+      { property: "og:title", content: "Demo Account — TRadeEAsy" },
       { property: "og:description", content: "Buy and sell crypto with virtual money and track your P&L." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

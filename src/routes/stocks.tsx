@@ -11,9 +11,9 @@ import { usd } from "@/components/kit";
 export const Route = createFileRoute("/stocks")({
   head: () => ({
     meta: [
-      { title: "NYSE Stocks — Quantflow" },
+      { title: "NYSE Stocks — TRadeEAsy" },
       { name: "description", content: "Browse every NYSE-listed stock with live prices and trade from your virtual wallet." },
-      { property: "og:title", content: "NYSE Stocks — Quantflow" },
+      { property: "og:title", content: "NYSE Stocks — TRadeEAsy" },
       { property: "og:description", content: "All NYSE stocks with live prices." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

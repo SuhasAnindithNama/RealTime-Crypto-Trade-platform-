@@ -84,7 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Quantflow" },
+      { title: "TRadeEAsy" },
       { name: "description", content: "Real-time crypto trading engine" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -151,7 +151,7 @@ function RootComponent() {
       <Backdrop />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <nav className="sticky top-0 z-10 flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-border bg-background/80 px-4 py-3 backdrop-blur md:px-6">
-        <span className="font-display text-xl font-bold tracking-tight">Quant<span className="text-primary">flow</span></span>
+        <span className="font-display text-xl font-bold tracking-tight">TRade<span className="text-primary">EAsy</span></span>
         <div className="flex flex-wrap gap-1">
           {([["/", "Crypto"], ["/stocks", "NYSE Stocks"], ["/wallet", "Wallet"], ["/watchlist", "Watchlist"], ["/research", "AI Research"], ["/account", "Crypto demo"], ["/backtest", "Backtest"]] as const).map(([to, l]) => (
             <Link key={to} to={to} className="navlink" activeProps={{ "data-active": "true" }} activeOptions={{ exact: true }}>{l}</Link>
